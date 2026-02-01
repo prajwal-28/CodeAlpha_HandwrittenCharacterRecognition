@@ -1,0 +1,8 @@
+tensorflow
+numpy
+opencv-python
+matplotlib
+tensorflow-datasets
+streamlit
+streamlit-drawable-canvas
+h5py
